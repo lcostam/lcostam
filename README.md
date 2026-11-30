@@ -2,15 +2,7 @@
 
 ## 🚀 About Me
 
-👨‍💻 I am Leandro Miranda, a **Senior Software Engineer** based in Brazil, with **20 years** of hands-on experience.
-
-🔄 Currently **modernizing legacy systems**, rewriting a debt collection system from Java/JSP to Laravel and React.
-
-📊 Building **data pipelines** that extract data from spreadsheets and multiple sources into dashboards that support public debt recovery.
-
-👨‍🏫 Taught algorithms and object-oriented programming for 11 years.
-
-🎓 I hold a Bachelor's degree in **Information Technology** and a **Master of Science** in Computational Modeling.
+I'm Leandro Miranda, a **Senior Software Engineer** from Brazil with 20 years of experience building web systems, mostly for the public sector and finance. I work across the stack with **Python**, **PHP/Laravel**, **React** and **PostgreSQL**, focusing on back-end APIs, data processing and the modernization of legacy systems. I hold an MSc in Computational Modeling and spent 11 years teaching algorithms and object-oriented programming, which shaped how I write and explain code.
 
 ## 🛠️ Skills
 
